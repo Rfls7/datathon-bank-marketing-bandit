@@ -1,0 +1,15 @@
+# Python
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Ambiente virtual
+.venv/
+venv/
+env/
+
+# MLflow
+mlruns/
+
+# Dados
+data/raw/

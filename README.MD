@@ -22,6 +22,18 @@ A estratégia foi comparada com um modelo Baseline de política fixa.
 
 ---
 
+# Por que Thompson Sampling?
+
+O problema proposto pelo Datathon consiste em recomendar ofertas bancárias de forma dinâmica, buscando maximizar a taxa de conversão dos clientes. Diferentemente de um problema tradicional de classificação, em que o modelo é treinado uma única vez e utilizado apenas para inferência, esse cenário envolve um processo contínuo de tomada de decisão, no qual cada recomendação gera uma nova informação sobre o comportamento do cliente.
+
+Nesse contexto, o algoritmo **Thompson Sampling** foi escolhido por ser uma das abordagens mais conhecidas para problemas de **Multi-Armed Bandits**. Seu principal diferencial é equilibrar automaticamente o dilema entre **exploração** (testar ofertas ainda pouco conhecidas) e **exploração do conhecimento adquirido** (priorizar ofertas com melhor desempenho observado). Essa característica permite que o algoritmo aprenda continuamente qual produto possui maior probabilidade de conversão, adaptando suas recomendações conforme novas interações são observadas.
+
+Outra vantagem da abordagem é sua simplicidade computacional e facilidade de atualização. Como o algoritmo mantém distribuições de probabilidade para cada oferta, novos resultados podem ser incorporados de forma incremental, sem a necessidade de reprocessar toda a base de dados ou realizar um novo treinamento completo. Essa característica torna o Thompson Sampling especialmente adequado para aplicações em marketing, recomendação de produtos e sistemas que operam em tempo real.
+
+Neste projeto, o algoritmo foi utilizado para selecionar entre três ofertas bancárias simuladas (**Premium Credit Card**, **Personal Loan** e **Term Deposit**), sendo comparado com uma política fixa (Baseline). Os resultados demonstraram um ganho de aproximadamente **17,12%** na taxa de conversão em relação à estratégia tradicional, evidenciando o potencial da abordagem para otimização de campanhas de marketing.
+
+---
+
 # Dataset
 
 Foi utilizada a base pública **Bank Marketing Dataset**.
@@ -324,5 +336,6 @@ Além da camada de inferência, o ciclo de vida do modelo seria gerenciado pelo 
 # Autores
 
 Projeto desenvolvido para o Datathon da Pós-Tech FIAP pelo aluno Rafael Sobral Souza Martins, rm368492.
+
 
 

@@ -339,3 +339,5 @@ Projeto desenvolvido para o Datathon da Pós-Tech FIAP pelo aluno Rafael Sobral 
 
 
 
+MLFLOW
+![alt text](images\mlflow.png)
